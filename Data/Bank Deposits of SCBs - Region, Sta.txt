@@ -1,0 +1,5 @@
+Bank Deposits of SCBs - Region, State, District, Bank Group, Population Group-Wise - Annual
+
+https://data.rbi.org.in/#/dbie/reports/Publication/Time-Series%20Publications/Annual%20Basic%20Statistical%20Return%20%28BSR%29-2%20on%20Deposits%20with%20Scheduled%20Commercial%20Banks%20-%20%28Including%20Regional%20Rural%20Banks%29/Time%20Series/Time%20Series%20Detailed%20Data
+
+	
